@@ -1,0 +1,23 @@
+# Environment-specific paths. Edit the section for your machine.
+# PC (Windows, 6 GB GPU)
+pc:
+  project_root: "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai"
+  data_dir: "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data"
+  drive_root: "G:/My Drive/college-ai"
+  drive_data: "G:/My Drive/college-ai/data"
+  drive_models: "G:/My Drive/college-ai/models"
+  drive_checkpoints: "G:/My Drive/college-ai/checkpoints"
+  ollama_host: "http://localhost:11434"
+
+# Colab (T4, 16 GB)
+colab:
+  project_root: "/content/college-ai"
+  data_dir: "/content/drive/MyDrive/college-ai/data"
+  drive_root: "/content/drive/MyDrive/college-ai"
+  drive_data: "/content/drive/MyDrive/college-ai/data"
+  drive_models: "/content/drive/MyDrive/college-ai/models"
+  drive_checkpoints: "/content/drive/MyDrive/college-ai/checkpoints"
+  ollama_host: "http://localhost:11434"
+
+# Which environment is active (pc | colab)
+active: pc

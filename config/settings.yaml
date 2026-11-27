@@ -1,0 +1,28 @@
+# College Agent settings
+llm:
+  provider: ollama
+  model: qwen3.5:2b          # small, fits 6 GB GPU
+  temperature: 0.2
+  num_ctx: 4096
+
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  device: cuda                 # cuda on PC/Colab, cpu fallback
+
+vector_db:
+  backend: chroma
+  persist_dir: "data/chroma"
+
+ocr:
+  engine: tesseract
+  lang: eng
+
+audio:
+  engine: faster-whisper
+  model: base
+  device: cuda
+
+roles:
+  - student
+  - tutor
+  - researcher

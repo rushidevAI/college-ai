@@ -1,0 +1,21 @@
+# Never commit data, models, secrets
+data/
+models/
+checkpoints/
+*.pt
+*.bin
+*.gguf
+*.safetensors
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+secrets/
+*.log
+.DS_Store
+Thumbs.db
+# Drive mount (local only)
+drive/
