@@ -1,0 +1,42 @@
+"""Answer generation with sources via Ollama."""
+import os
+from config import settings, paths
+
+
+def load_prompt():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "prompts", "qa.txt")
+    with open(p, "r", encoding="utf-8") as f:
+        return f.read()
+
+
+def format_context(hits):
+    lines = []
+    for i, h in enumerate(hits, 1):
+        src = h.get("metadata", {}).get("source_path", "unknown")
+        lines.append(f"[{i}] ({src})\n{h['text']}")
+    return "\n\n".join(lines)
+
+
+def generate(question, hits, role="student", model=None):
+    cfg = settings()
+    p, env = paths()
+    model = model or cfg["llm"]["model"]
+    prompt_tmpl = load_prompt()
+    context = format_context(hits) if hits else "No relevant context found."
+    prompt = prompt_tmpl.format(role=role, context=context, question=question)
+    try:
+        import ollama
+        client = ollama.Client(host=p["ollama_host"])
+        resp = client.chat(model=model, messages=[{"role": "user", "content": prompt}],
+                           options={"temperature": cfg["llm"].get("temperature", 0.2)})
+        answer = resp["message"]["content"]
+    except Exception as e:
+        answer = f"LLM error: {e}"
+    sources = []
+    seen = set()
+    for h in hits:
+        src = h.get("metadata", {}).get("source_path", "unknown")
+        if src not in seen:
+            seen.add(src)
+            sources.append(src)
+    return {"answer": answer, "sources": sources, "hits": hits}
