@@ -1,4 +1,4 @@
-# Web crawler config (Plan B)
+# Web crawler config (Plan B) - Wikipedia focused
 sources:
   - wikipedia
 seed_topics:
@@ -11,14 +11,24 @@ seed_topics:
   - Graph (abstract data type)
   - Breadth-first search
   - Depth-first search
+  - Hash table
+  - Sorting algorithm
+  - Big O notation
+  - Recursion (computer science)
+  - Object-oriented programming
+  - Database
+  - Operating system
+  - Computer network
+  - Machine learning
+  - Artificial intelligence
 limits:
   max_pages: 20
   max_depth: 1
   delay_seconds: 1.0
-  batch_size: 5            # articles per batch
+  batch_size: 5
   ram_batch_mb: 100
 allowed_domains:
   - en.wikipedia.org
-topic_filter: ""           # optional keyword filter
+topic_filter: ""
 licence: "CC BY-SA 4.0"
 user_agent: "CollegeAgentBot/1.0 (educational; contact: rushidevAI)"
