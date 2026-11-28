@@ -18,7 +18,7 @@ pytesseract>=0.3.10
 # Documents
 python-docx>=1.1.0
 python-pptx>=0.6.23
-Pillow>=10.0.0
+Pillow>=10.0.0,<13.0
 pdfplumber>=0.11.0
 pypdf>=4.0.0
 
@@ -30,3 +30,8 @@ tqdm>=4.66.0
 # Fine-tuning (Phase 5)
 peft>=0.12.0
 rich>=13.0.0
+
+# Colab compatibility
+oauthlib>=3.2.0,<4.0
+opentelemetry-api>=1.39.0,<=1.42.1
+opentelemetry-sdk>=1.39.0,<=1.42.1
