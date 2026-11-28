@@ -3,7 +3,7 @@ import os
 import uuid
 from config import settings, paths
 
-COLLECTIONS = ["academics", "notices", "exams", "student_records", "admin"]
+COLLECTIONS = ["academics", "notices", "exams", "student_records", "admin", "external_wikipedia"]
 
 ROLE_HIERARCHY = {
     "public": ["public"],

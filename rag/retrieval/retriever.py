@@ -20,7 +20,7 @@ def build_where(user_role, user_id=None, extra=None):
 
 def search(store, query, user_role="student", user_id=None, collections=None, n_per=4, extra_filters=None):
     if collections is None:
-        collections = ["academics", "notices", "exams", "student_records", "admin"]
+        collections = ["academics", "notices", "exams", "student_records", "admin", "external_wikipedia"]
     results = []
     for col in collections:
         if col == "student_records" and user_role not in ("admin", "faculty") and not user_id:

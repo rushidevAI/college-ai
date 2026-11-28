@@ -1,0 +1,24 @@
+# Web crawler config (Plan B)
+sources:
+  - wikipedia
+seed_topics:
+  - Data structure
+  - Array data structure
+  - Linked list
+  - Stack (abstract data type)
+  - Queue (abstract data type)
+  - Binary search tree
+  - Graph (abstract data type)
+  - Breadth-first search
+  - Depth-first search
+limits:
+  max_pages: 20
+  max_depth: 1
+  delay_seconds: 1.0
+  batch_size: 5            # articles per batch
+  ram_batch_mb: 100
+allowed_domains:
+  - en.wikipedia.org
+topic_filter: ""           # optional keyword filter
+licence: "CC BY-SA 4.0"
+user_agent: "CollegeAgentBot/1.0 (educational; contact: rushidevAI)"
