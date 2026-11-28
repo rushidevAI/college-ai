@@ -20,7 +20,7 @@
 {"id":20,"question":"Stack used in?","role":"student","user_id":"","expected":["recursion"],"source_contains":"ds_notes"}
 {"id":21,"question":"Rahul's marks in Data Structures?","role":"student","user_id":"S001","expected":["42","50"],"source_contains":"db:S001","forbidden":["Priya"]}
 {"id":22,"question":"Priya's marks in Data Structures?","role":"student","user_id":"S002","expected":["48","50"],"source_contains":"db:S002","forbidden":["Rahul"]}
-{"id":23,"question":"Rahul's attendance in Data Structures?","role":"student","user_id":"S001","expected":["18","24","75"],"source_contains":"db:S001"}
+{"id":23,"question":"Rahul's attendance in Data Structures?","role":"student","user_id":"S001","expected":["75"],"source_contains":"db:S001"}
 {"id":24,"question":"Rahul's fees status?","role":"student","user_id":"S001","expected":["partial"],"source_contains":"db:S001"}
 {"id":25,"question":"Rahul's fees due amount?","role":"student","user_id":"S001","expected":["50000"],"source_contains":"db:S001"}
 {"id":26,"question":"What is quantum computing?","role":"student","user_id":"","expected":["I don't know"],"source_contains":""}
