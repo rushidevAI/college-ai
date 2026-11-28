@@ -1,7 +1,7 @@
 {
   "total": 35,
-  "passed": 25,
-  "score": 71.4,
+  "passed": 31,
+  "score": 88.6,
   "results": [
     {
       "id": 1,
@@ -9,7 +9,7 @@
       "kw_ok": false,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Arrays are defined as a collection of elements stored in contiguous memory locations [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\no",
+      "answer": "An array is a collection of elements stored in contiguous memory locations [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_not",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
@@ -26,7 +26,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "The time complexity for array access is O(1). [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt]",
+      "answer": "Time complexity for array access is O(1). [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt]",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
@@ -43,7 +43,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "A linked list is a linear data structure where elements are linked using pointers. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\note",
+      "answer": "A linked list is defined as a linear data structure where elements are linked using pointers [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStruc",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
@@ -60,7 +60,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Stack operations include push, pop, and peek [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "answer": "Stack operations include push, pop, and peek. This information is found in the Data Structures Notes for BCA Sem 3 [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academ",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
@@ -77,7 +77,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "A Stack is a LIFO structure [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "answer": "A stack is a LIFO structure [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
@@ -94,7 +94,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "A queue is a FIFO structure with operations enqueue and dequeue, used in BFS and scheduling [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStruct",
+      "answer": "A queue is a FIFO structure with operations enqueue and dequeue [source: 2].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -107,11 +107,11 @@
     },
     {
       "id": 7,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "The Binary Search Tree property states that the left child is less than the root, which is less than the right child [1]. Additionally, notes specify that each node has at most two children, with the ",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
@@ -128,7 +128,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Inorder traversal of a Binary Search Tree gives sorted order [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf].",
+      "answer": "The inorder traversal of a Binary Search Tree (BST) gives elements in sorted order [source: 1].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -141,11 +141,11 @@
     },
     {
       "id": 9,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "Based on the provided context, graph traversal algorithms include Breadth-First Search (BFS) and Depth-First Search (DFS). This information is found in the Data Structures Notes for BCA Sem 3 Arrays [",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
@@ -162,7 +162,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Based on the syllabus document provided, the units in the Data Structures syllabus are:\n\n*   Unit 1: Arrays and Strings [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\a",
+      "answer": "Based on the provided syllabus document, the Data Structures syllabus includes the following five units:\n\n*   **Unit 1:** Arrays and Strings [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/coll",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
@@ -179,7 +179,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "The textbook for Data Structures is \"Data Structures Using C by Reema Thareja\" [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus",
+      "answer": "The textbook for Data Structures is \"Data Structures Using C by Reema Thareja\". This information is found in the syllabus document [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/dat",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
@@ -213,7 +213,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Students must carry hall tickets to appear for the exam. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt]",
+      "answer": "Based on the exam notice provided in the context:\n\n**Students must carry hall tickets to the exam.** [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_no",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
@@ -230,7 +230,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "The minimum attendance required is 75%. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx]",
+      "answer": "Minimum attendance required is 75%. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx]",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
@@ -243,11 +243,11 @@
     },
     {
       "id": 15,
-      "ok": true,
-      "kw_ok": true,
+      "ok": false,
+      "kw_ok": false,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Medical leave requires a certificate within 3 days [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx].",
+      "answer": "",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
@@ -264,7 +264,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Based on [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt], Question Paper - Data Structures BCA Sem 3 (2026), Q1 asks to \"Expla",
+      "answer": "Based on the provided context, Question 1 asks to \"Explain array vs linked list.\" [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.t",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
@@ -277,11 +277,11 @@
     },
     {
       "id": 17,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "Based on the provided context, the topics in the Data Structures slides include Arrays, Linked Lists, Stacks, Queues, Trees, and Graphs [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-a",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
@@ -298,7 +298,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Inorder traversal of a Binary Search Tree gives sorted order [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf].",
+      "answer": "The Inorder traversal of a Binary Search Tree gives sorted order [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -315,7 +315,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Time complexity for access is O(1) [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "answer": "According to the Data Structures Notes for BCA Sem 3 Arrays, the time complexity for access is O(1). [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\D",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
@@ -345,11 +345,11 @@
     },
     {
       "id": 21,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "Rahul Sharma scored 42.0/50.0 in Data Structures (midterm) in 2026 [source: db:S001].",
       "sources": [
         "db:S001",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
@@ -381,11 +381,11 @@
     },
     {
       "id": 23,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "Rahul's attendance in Data Structures is 18/24 (75.0%) [source: db:S001].",
       "sources": [
         "db:S001",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
@@ -399,11 +399,11 @@
     },
     {
       "id": 24,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "Rahul Sharma's fees status is partial [source: db:S001]. He has a due amount of 50000.0 and paid 30000.0 [source: db:S00",
       "sources": [
         "db:S001",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
@@ -417,11 +417,11 @@
     },
     {
       "id": 25,
-      "ok": false,
-      "kw_ok": false,
+      "ok": true,
+      "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "Rahul's fees due amount is 50000.0 [source: db:S001].",
       "sources": [
         "db:S001",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
@@ -491,7 +491,7 @@
       "kw_ok": false,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "",
+      "answer": "I don't know based on the available college data.",
       "sources": [
         "db:S001",
         "db:S002",
@@ -510,7 +510,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "A graph is a collection of vertices and edges [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "answer": "A graph is defined as a collection of vertices and edges [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -527,7 +527,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Binary Search Tree search has an average time complexity of O(log n). [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.tx",
+      "answer": "The search complexity for a Binary Search Tree is O(log n) average [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -544,7 +544,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Queues are used in BFS (Breadth-First Search) and scheduling [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "answer": "Queues are used in BFS and scheduling [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -561,7 +561,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "A singly linked list has nodes with data and next pointer [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "answer": "A singly linked list has nodes with data and next pointer. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt]",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
@@ -578,7 +578,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "Students must report 30 minutes before the exam starts [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt].",
+      "answer": "Exam reporting time is 30 minutes before exam [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt].",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
@@ -595,7 +595,7 @@
       "kw_ok": true,
       "src_ok": true,
       "priv_ok": true,
-      "answer": "A stack is defined as a LIFO (Last In First Out) structure in the notes, which includes operations like push, pop, and peek [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\colle",
+      "answer": "A stack is a LIFO structure with operations push, pop, and peek, used in recursion and expression evaluation [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BC",
       "sources": [
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
         "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",

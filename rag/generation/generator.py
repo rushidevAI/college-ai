@@ -29,9 +29,20 @@ def generate(question, hits, role="student", model=None):
     answer = ""
     for attempt in range(3):
         try:
-            resp = client.chat(model=model, messages=[{"role": "user", "content": prompt}],
-                               options={"temperature": cfg["llm"].get("temperature", 0.2)})
+            try:
+                resp = client.chat(model=model, messages=[{"role": "user", "content": prompt}],
+                                   options={"temperature": cfg["llm"].get("temperature", 0.2)}, think=False)
+            except TypeError:
+                resp = client.chat(model=model, messages=[{"role": "user", "content": prompt}],
+                                   options={"temperature": cfg["llm"].get("temperature", 0.2)})
             answer = (resp["message"]["content"] or "").strip()
+            # Fallback to thinking content if content empty
+            if not answer:
+                th = (resp["message"].get("thinking") or "").strip()
+                if th:
+                    # take last non-empty line
+                    lines = [l for l in th.splitlines() if l.strip()]
+                    answer = lines[-1].strip() if lines else ""
             if answer:
                 break
         except Exception as e:
