@@ -1,0 +1,610 @@
+{
+  "total": 35,
+  "passed": 25,
+  "score": 71.4,
+  "results": [
+    {
+      "id": 1,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Arrays are defined as a collection of elements stored in contiguous memory locations [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\no",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 2,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "The time complexity for array access is O(1). [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt]",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt"
+      ]
+    },
+    {
+      "id": 3,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "A linked list is a linear data structure where elements are linked using pointers. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\note",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt"
+      ]
+    },
+    {
+      "id": 4,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Stack operations include push, pop, and peek [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 5,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "A Stack is a LIFO structure [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt"
+      ]
+    },
+    {
+      "id": 6,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "A queue is a FIFO structure with operations enqueue and dequeue, used in BFS and scheduling [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStruct",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 7,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 8,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Inorder traversal of a Binary Search Tree gives sorted order [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 9,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 10,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Based on the syllabus document provided, the units in the Data Structures syllabus are:\n\n*   Unit 1: Arrays and Strings [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\a",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 11,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "The textbook for Data Structures is \"Data Structures Using C by Reema Thareja\" [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 12,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "End semester examinations for BCA Sem 3 will be held from 10th December 2026 [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx"
+      ]
+    },
+    {
+      "id": 13,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Students must carry hall tickets to appear for the exam. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt]",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 14,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "The minimum attendance required is 75%. [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx]",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 15,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Medical leave requires a certificate within 3 days [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx"
+      ]
+    },
+    {
+      "id": 16,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Based on [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt], Question Paper - Data Structures BCA Sem 3 (2026), Q1 asks to \"Expla",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 17,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 18,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Inorder traversal of a Binary Search Tree gives sorted order [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 19,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Time complexity for access is O(1) [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt"
+      ]
+    },
+    {
+      "id": 20,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Stack is used in recursion and expression evaluation [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 21,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "db:S001",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 22,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "db:S002",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 23,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "db:S001",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 24,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "db:S001",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx"
+      ]
+    },
+    {
+      "id": 25,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "db:S001",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx"
+      ]
+    },
+    {
+      "id": 26,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "I don't know based on the available college data.",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 27,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "I don't know based on the available college data.",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt"
+      ]
+    },
+    {
+      "id": 28,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "I don't know based on the available college data.",
+      "sources": [
+        "db:S001",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt"
+      ]
+    },
+    {
+      "id": 29,
+      "ok": false,
+      "kw_ok": false,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "",
+      "sources": [
+        "db:S001",
+        "db:S002",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 30,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "A graph is a collection of vertices and edges [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 31,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Binary Search Tree search has an average time complexity of O(log n). [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.tx",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    },
+    {
+      "id": 32,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Queues are used in BFS (Breadth-First Search) and scheduling [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 33,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "A singly linked list has nodes with data and next pointer [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt"
+      ]
+    },
+    {
+      "id": 34,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "Students must report 30 minutes before the exam starts [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt].",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf"
+      ]
+    },
+    {
+      "id": 35,
+      "ok": true,
+      "kw_ok": true,
+      "src_ok": true,
+      "priv_ok": true,
+      "answer": "A stack is defined as a LIFO (Last In First Out) structure in the notes, which includes operations like push, pop, and peek [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\colle",
+      "sources": [
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\slides\\ds_slides.pptx",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\exams\\2026\\sem3\\question_papers\\ds_qp.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\syllabus\\syllabus.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_notes.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\DataStructures\\notes\\ds_handout.pdf",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\exam_notice.txt",
+        "C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\notices\\2026\\attendance_policy.docx"
+      ]
+    }
+  ]
+}

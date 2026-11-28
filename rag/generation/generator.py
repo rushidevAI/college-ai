@@ -24,14 +24,19 @@ def generate(question, hits, role="student", model=None):
     prompt_tmpl = load_prompt()
     context = format_context(hits) if hits else "No relevant context found."
     prompt = prompt_tmpl.format(role=role, context=context, question=question)
-    try:
-        import ollama
-        client = ollama.Client(host=p["ollama_host"])
-        resp = client.chat(model=model, messages=[{"role": "user", "content": prompt}],
-                           options={"temperature": cfg["llm"].get("temperature", 0.2)})
-        answer = resp["message"]["content"]
-    except Exception as e:
-        answer = f"LLM error: {e}"
+    import ollama
+    client = ollama.Client(host=p["ollama_host"])
+    answer = ""
+    for attempt in range(3):
+        try:
+            resp = client.chat(model=model, messages=[{"role": "user", "content": prompt}],
+                               options={"temperature": cfg["llm"].get("temperature", 0.2)})
+            answer = (resp["message"]["content"] or "").strip()
+            if answer:
+                break
+        except Exception as e:
+            answer = f"LLM error: {e}"
+            break
     sources = []
     seen = set()
     for h in hits:
