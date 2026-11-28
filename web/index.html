@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>College Agent</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; }
+  h1 { color: #2c3e50; }
+  #q { width: 100%; padding: 10px; font-size: 16px; }
+  button { padding: 10px 20px; font-size: 16px; background: #3498db; color: white; border: none; cursor: pointer; }
+  #answer { margin-top: 20px; padding: 15px; background: #f4f4f4; border-radius: 8px; white-space: pre-wrap; }
+  .src { font-size: 12px; color: #7f8c8d; margin-top: 10px; }
+</style>
+</head>
+<body>
+<h1>College Agent</h1>
+<p>Ask anything about your college data.</p>
+<input id="q" placeholder="Type your question..." />
+<button onclick="ask()">Ask</button>
+<div id="answer"></div>
+<script>
+async function ask() {
+  const q = document.getElementById('q').value;
+  if (!q) return;
+  document.getElementById('answer').innerText = 'Thinking...';
+  const res = await fetch('/ask', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({question: q, role: 'student'})
+  });
+  const data = await res.json();
+  let out = data.answer + '\n\nSources:\n';
+  (data.sources || []).forEach(s => out += ' - ' + s + '\n');
+  document.getElementById('answer').innerText = out;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+{
+  "version": "smoke_test",
+  "total": 14,
+  "passed": 14,
+  "score": 100.0,
+  "results": [
+    {
+      "question": "What data structures are mentioned in the slide?",
+      "ok": true,
+      "answer": "Based on the provided context, the following data structures are mentioned in the slide [1]:\n\n*   **Arrays**\n*   **Linked Lists**\n*   **Stacks**\n*   **Queues**\n*   **Trees**\n*   **Graphs**"
+    },
+    {
+      "question": "What is the primary advantage of a circular linked list over a dynamic array when removing nodes?",
+      "ok": true,
+      "answer": "Based on the provided context, the primary advantage of a circular linked list over a dynamic array regarding node removal is that it allows for deletion in constant time.\n\n*   **Dynamic Array:** Remo"
+    },
+    {
+      "question": "How does a self-organizing list reduce search times for data retrieval?",
+      "ok": true,
+      "answer": "A self-organizing list reduces search times by rearranging its nodes based on a heuristic that keeps commonly accessed nodes at the head of the list [source: 1]. This scheme ensures that recently used"
+    },
+    {
+      "question": "What happens if you try to use removeBeginning() on a list that only contains one node?",
+      "ok": true,
+      "answer": "If you try to use `removeBeginning()` on a list that only contains one node, the function sets `list.firstNode` to `null`. This effectively removes the single node from the list.\n\n**Source:** [1]"
+    },
+    {
+      "question": "Which unit covers trees and binary search trees?",
+      "ok": true,
+      "answer": "Based on the syllabus provided in [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\college\\academics\\BCA\\sem3\\Syllabus\\syllabus.txt], Unit 4 covers Trees and Binary Search Trees."
+    },
+    {
+      "question": "Which book by Robert Sedgewick discusses algorithms in C?",
+      "ok": true,
+      "answer": "Based on the provided context, the book by Robert Sedgewick that discusses algorithms in C is **\"Algorithms in C\"**.\n\n*   **Source:** [2] (https://en.wikipedia.org/wiki/Linked_list) - \"Sedgewick, Robe"
+    },
+    {
+      "question": "How does a concrete implementation differ from an ADT?",
+      "ok": true,
+      "answer": "A data structure corresponds directly to a single concrete implementation, whereas an Abstract Data Type (ADT) describes the logical form or algebraic structure of the data type without describing how"
+    },
+    {
+      "question": "What is a trie also known as?",
+      "ok": true,
+      "answer": "A trie, or prefix tree, is also known as a [source: https://en.wikipedia.org/wiki/Data_structure]."
+    },
+    {
+      "question": "Which standard libraries implement common data structures in modern programming languages like C++ and Java?",
+      "ok": true,
+      "answer": "Modern programming languages typically come with standard libraries that implement the most common data structures, such as the **C++ Standard Template Library** [1], the **Java Collections Framework*"
+    },
+    {
+      "question": "What is a primary disadvantage of using a linked list for data access?",
+      "ok": true,
+      "answer": "A primary disadvantage of using a linked list for data access is that the time complexity is linear with respect to the number of nodes in the list, meaning data access time increases as the list grow"
+    },
+    {
+      "question": "How does the text describe the initial setup for building a linked list using an array?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no information describing how to build a linked list using an array as its initial setup. The available documents only define what a linked list is and compare "
+    },
+    {
+      "question": "Which of the following is NOT listed as a data structure in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, the following are explicitly listed as data structures: Arrays, Linked Lists, Stacks, Queues, Trees, and Graphs.\n\nThe following items are **NOT** listed as data structur"
+    },
+    {
+      "question": "What percentage of attendance is required to appear in exams?",
+      "ok": true,
+      "answer": "Based on the provided context, the minimum attendance required to appear in exams is 75%.\n\nSource [1] states: \"Minimum 75% attendance required to appear in exams.\""
+    },
+    {
+      "question": "How should the list handle be configured if the list is empty?",
+      "ok": true,
+      "answer": "Based on the provided context, here are the answers regarding how the list handle should be configured for an empty linked list:\n\n*   **Singly Linked List:** The handle should point to the sentinel no"
+    }
+  ]
+}
