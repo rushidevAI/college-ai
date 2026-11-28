@@ -25,5 +25,24 @@ def main():
     for s in result["sources"]:
         print(" -", s)
 
+    # Optional Q&A logging for training data
+    if os.environ.get("COLLEGE_LOG_QA", "").lower() in ("1", "true", "yes"):
+        try:
+            import json, datetime
+            log_dir = os.path.join(ROOT, "data", "training", "raw")
+            os.makedirs(log_dir, exist_ok=True)
+            log_path = os.path.join(log_dir, "qa_log.jsonl")
+            entry = {
+                "question": question,
+                "answer": result["answer"],
+                "sources": result["sources"],
+                "role": role,
+                "timestamp": datetime.datetime.now().isoformat(),
+            }
+            with open(log_path, "a", encoding="utf-8") as f:
+                f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+        except Exception:
+            pass
+
 if __name__ == "__main__":
     main()
