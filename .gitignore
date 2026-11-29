@@ -19,3 +19,5 @@ secrets/
 Thumbs.db
 # Drive mount (local only)
 drive/
+# Crawler state
+rag/crawler/state/*/state.json
