@@ -14,7 +14,7 @@ LOG_DIR = os.path.join(ROOT, "model", "scratch", "logs")
 
 
 class QADataset(Dataset):
-    def __init__(self, path, tokenizer, block_size=256):
+    def __init__(self, path, tokenizer, block_size=128):
         self.block_size = block_size
         self.tokenizer = tokenizer
         self.examples = []
@@ -25,23 +25,12 @@ class QADataset(Dataset):
                 r = json.loads(line)
                 text = f"Q: {r['question']}\nA: {r['answer']}"
                 ids = tokenizer.encode(text).ids
-                if len(ids) < 8:
+                if len(ids) < 2:
                     continue
-                # chunk into block_size
-                for i in range(0, len(ids) - block_size, block_size // 2):
-                    chunk = ids[i:i+block_size+1]
-                    if len(chunk) >= block_size + 1:
-                        self.examples.append((chunk[:block_size], chunk[1:block_size+1]))
-        if not self.examples:
-            # fallback: pad short sequences
-            for line in open(path, encoding="utf-8"):
-                if not line.strip(): continue
-                r = json.loads(line)
-                text = f"Q: {r['question']}\nA: {r['answer']}"
-                ids = tokenizer.encode(text).ids
-                if len(ids) < 2: continue
-                # pad
-                ids = ids + [0]*(block_size+1-len(ids))
+                # pad short sequences
+                if len(ids) < block_size + 1:
+                    ids = ids + [0] * (block_size + 1 - len(ids))
+                # create at least one example per Q&A pair
                 self.examples.append((ids[:block_size], ids[1:block_size+1]))
 
     def __len__(self):
@@ -70,7 +59,6 @@ def main():
     train_path = os.path.join(ROOT, "data", "training", "splits", "train.jsonl")
     val_path = os.path.join(ROOT, "data", "training", "splits", "val.jsonl")
 
-    # smoke test: use first 100 lines
     if args.smoke:
         tmp = os.path.join(ROOT, "data", "training", "splits", "_smoke_train.jsonl")
         with open(train_path) as f, open(tmp, "w") as out:
@@ -84,14 +72,17 @@ def main():
     block_size = 128
     train_ds = QADataset(train_path, tokenizer, block_size)
     val_ds = QADataset(val_path, tokenizer, block_size)
-    train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, drop_last=True)
+    train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, drop_last=False)
     val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False, drop_last=False)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print("Device:", device, "train examples:", len(train_ds))
 
+    if len(train_ds) == 0:
+        print("ERROR: no training examples. Check data.")
+        return
+
     model = MiniGPT(vocab_size=vocab_size, n_embd=256, n_head=4, n_layer=4, block_size=block_size).to(device)
-    # smaller for PC smoke; full design uses 384/6/6/256
 
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, betas=(0.9, 0.95), weight_decay=0.1)
     scaler = torch.amp.GradScaler("cuda") if device == "cuda" else None
@@ -108,7 +99,11 @@ def main():
     step = start_step
     t0 = time.time()
     log_lines = []
-    while step < args.max_steps:
+    # Guard against infinite loop
+    max_iterations = args.max_steps * 2
+    iteration = 0
+    while step < args.max_steps and iteration < max_iterations:
+        iteration += 1
         for x, y in train_loader:
             if step >= args.max_steps:
                 break
@@ -127,21 +122,18 @@ def main():
             if step % 10 == 0 or step == 1:
                 elapsed = time.time() - t0
                 msg = f"step {step}/{args.max_steps} loss {loss.item():.4f} elapsed {elapsed:.1f}s"
-                print(msg)
+                print(msg, flush=True)
                 log_lines.append(msg)
             if step % 50 == 0:
-                # checkpoint
                 ckpt_path = os.path.join(CKPT_DIR, f"ckpt_step{step}.pt")
                 torch.save({"model": model.state_dict(), "optimizer": optimizer.state_dict(), "step": step}, ckpt_path)
-                print("saved checkpoint", ckpt_path)
-    # final checkpoint
+                print("saved checkpoint", ckpt_path, flush=True)
     final_path = os.path.join(CKPT_DIR, "ckpt_final.pt")
     torch.save({"model": model.state_dict(), "optimizer": optimizer.state_dict(), "step": step}, final_path)
-    print("final checkpoint:", final_path)
-    # save log
+    print("final checkpoint:", final_path, flush=True)
     with open(os.path.join(LOG_DIR, "train.log"), "a") as f:
         f.write("\n".join(log_lines) + "\n")
-    print("Done. Total steps:", step)
+    print("Done. Total steps:", step, flush=True)
 
 if __name__ == "__main__":
     main()
