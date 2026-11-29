@@ -59,6 +59,14 @@ def main():
     train_path = os.path.join(ROOT, "data", "training", "splits", "train.jsonl")
     val_path = os.path.join(ROOT, "data", "training", "splits", "val.jsonl")
 
+    if not os.path.exists(train_path):
+        print("ERROR: No training data found!")
+        print("Run these first:")
+        print("  python rag/crawler/crawler.py      # fetch Wikipedia data")
+        print("  python scripts/build_qa_pairs.py    # generate Q&A pairs")
+        print("  python scripts/split_data.py        # split into train/val/test")
+        return
+
     if args.smoke:
         tmp = os.path.join(ROOT, "data", "training", "splits", "_smoke_train.jsonl")
         with open(train_path) as f, open(tmp, "w") as out:
