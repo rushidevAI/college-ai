@@ -3,14 +3,13 @@ sources:
   - wikipedia
 seed_topics:
   - Data structure
-  - Array data structure
+  - Array (data structure)
   - Linked list
   - Stack (abstract data type)
   - Queue (abstract data type)
   - Binary search tree
+  - Binary tree
   - Graph (abstract data type)
-  - Breadth-first search
-  - Depth-first search
   - Hash table
   - Sorting algorithm
   - Big O notation
@@ -20,7 +19,9 @@ seed_topics:
   - Operating system
   - Computer network
   - Machine learning
+  - Neural network
   - Artificial intelligence
+  - Process (computing)
 limits:
   max_pages: 20
   max_depth: 1

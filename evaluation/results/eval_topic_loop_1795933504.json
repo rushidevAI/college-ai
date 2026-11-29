@@ -1,0 +1,868 @@
+{
+  "version": "topic_loop",
+  "total": 172,
+  "passed": 153,
+  "score": 89.0,
+  "results": [
+    {
+      "question": "What is the performance difference between ray-based separate chaining and standard linked list methods under heavy load?",
+      "ok": true,
+      "answer": "Based on the provided context, ray-based separate chaining is **97% more performant** when compared to the standard linked list method under heavy load [1], [2].\n\nAdditionally, it achieves constant ti"
+    },
+    {
+      "question": "What is the difference between internal and external storage regarding data structures in linked lists?",
+      "ok": true,
+      "answer": "Based on the provided context, here is the answer regarding the difference between internal and external storage in linked lists:\n\n*   **Internal Storage**: This involves storing the data of the list "
+    },
+    {
+      "question": "Which researchers continued the subfield of connectionism after neural network research was abandoned by AI and computer science?",
+      "ok": true,
+      "answer": "Researchers who continued the subfield of connectionism after neural network research was abandoned included John Hopfield, David Rumelhart, and Geoffrey Hinton. Their main success came in the mid-198"
+    },
+    {
+      "question": "How does a fusion approach of ensemble methods help machine learning models handle specific challenges?",
+      "ok": true,
+      "answer": "A fusion approach of ensemble methods helps machine learning models handle the learner's decision boundary, low samples, and ambiguous class issues that standard machine learning approaches tend to ha"
+    },
+    {
+      "question": "How are elements in a record typically indexed?",
+      "ok": false,
+      "answer": "Elements in a record are typically indexed by names [source: [1], [2], [3]]."
+    },
+    {
+      "question": "How is the balance factor of a node defined in an AVL tree?",
+      "ok": true,
+      "answer": "The balance factor of a node $X$ in an AVL tree is defined as the difference between the height of its right subtree and the height of its left subtree, denoted as $BF(X) = \\text{Height}(\\text{RightSu"
+    },
+    {
+      "question": "Why is a non-uniform distribution of hash values considered problematic?",
+      "ok": true,
+      "answer": "A non-uniform distribution of hash values is considered problematic because it increases the number of collisions and the cost of resolving them [source: 1]."
+    },
+    {
+      "question": "What is the primary purpose of the FCL?",
+      "ok": true,
+      "answer": "The primary purpose of the FCL (Framework Class Library) is to provide user interface, data access, database connectivity, cryptography, web application development, numeric algorithms, and network co"
+    },
+    {
+      "question": "What specific prediction did Ford CEO Jim Farley make about artificial intelligence and white-collar workers?",
+      "ok": true,
+      "answer": "Ford CEO Jim Farley predicted that \"artificial intelligence is going to replace literally half of all white-collar workers in the U.S.\" [source: 1]."
+    },
+    {
+      "question": "Which organization distributes technical titles through the O'Reilly Online Learning e-reference service?",
+      "ok": true,
+      "answer": "Based on the provided context, Addison\u2013Wesley distributes its technical titles through the O'Reilly Online Learning e-reference service. [1]"
+    },
+    {
+      "question": "How does machine learning optimize smartphone performance according to the text?",
+      "ok": true,
+      "answer": "According to the provided context, machine learning technology optimizes smartphone performance and thermal behavior based on the user's interaction with the phone [source: 1]."
+    },
+    {
+      "question": "What does Explainable AI (XAI) contrast with in machine learning?",
+      "ok": true,
+      "answer": "Explainable AI (XAI) contrasts with the \"black box\" concept in machine learning where even its designers cannot explain why an AI arrived at a specific decision. [source: 1]"
+    },
+    {
+      "question": "What is the name of the textbook mentioned in the syllabus?",
+      "ok": true,
+      "answer": "The textbook mentioned in the syllabus is \"Data Structures Using C by Reema Thareja\".\n\nSource [1]"
+    },
+    {
+      "question": "Which book was the first computer book published by Addison-Wesley?",
+      "ok": true,
+      "answer": "The first computer book published by Addison\u2013Wesley was \"Programs for an Electronic Digital Computer,\" by Wilkes, Wheeler, and Gill [source: 2]."
+    },
+    {
+      "question": "What are some examples of hobby operating systems mentioned in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, the following examples of hobby operating systems are mentioned:\n\n*   **Syllable**\n*   **TempleOS**\n\nThese are cited from source [1] and [2], which state: \"Examples of h"
+    },
+    {
+      "question": "What is the ideal case for hashing according to the text?",
+      "ok": true,
+      "answer": "The ideal case for hashing, according to the text, is when hash collisions do not occur or are handled efficiently, allowing for constant-time access in the average case [source: 5].\n\nHowever, the tex"
+    },
+    {
+      "question": "Which function updates the firstNode if inserting a node at the beginning of the list?",
+      "ok": true,
+      "answer": "Based on the provided context, the function that updates `firstNode` when inserting a node at the beginning of a singly linked list is `insertBeginning(List list, Node newNode)`.\n\nAccording to [source"
+    },
+    {
+      "question": "What is the definition of the load factor (\u03b1) in a hash table?",
+      "ok": true,
+      "answer": "The load factor (\u03b1) is defined as the ratio of the number of stored elements to the number of available slots, with lower load factors generally yielding faster operations. It is calculated as follows"
+    },
+    {
+      "question": "Why might allocating memory separately for each new element in a dynamic array be wasteful?",
+      "ok": true,
+      "answer": "Allocating memory separately for each new element in a dynamic array can be wasteful because it creates and manages a private memory space for its nodes, which increases the complexity of the implemen"
+    },
+    {
+      "question": "How does keeping nodes together in memory improve locality of reference?",
+      "ok": true,
+      "answer": "Keeping nodes together in memory improves locality of reference by ensuring that frequently accessed data remains close to each other in physical memory, which enhances cache performance [1], [2], [4]"
+    },
+    {
+      "question": "What is one main disadvantage of using dynamic memory allocation for each node?",
+      "ok": true,
+      "answer": "One main disadvantage of using dynamic memory allocation for each node is that it creates and manages a private memory space for its nodes, which leads to increased implementation complexity [1].\n\nAdd"
+    },
+    {
+      "question": "In what scenarios is a machine learning approach particularly useful according to the text?",
+      "ok": true,
+      "answer": "Based on the provided context, machine learning approaches are particularly useful in the following scenarios:\n\n*   **Diagnoses and Cures:** It was used to help make diagnoses and aid researchers in d"
+    },
+    {
+      "question": "In the context of algorithms, what does the word 'list' often mean?",
+      "ok": true,
+      "answer": "In the context of such algorithms, the word \"list\" often means \"list handle.\" [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\training\\cleaned\\corpus.txt]"
+    },
+    {
+      "question": "In what year did Deep learning begin to dominate industry benchmarks?",
+      "ok": false,
+      "answer": "Deep learning began to dominate industry benchmarks in **2012**.\n\nSource [1]: \"Deep learning began to dominate industry benchmarks in 2012 and was adopted throughout the field.\"\nSource [2]: \"Deep lear"
+    },
+    {
+      "question": "What is the current consensus in philosophy of mind regarding whether a machine has a mind or subjective experiences like humans?",
+      "ok": true,
+      "answer": "There is no settled consensus in philosophy of mind on whether a machine can have a mind, consciousness, or subjective experiences in the same sense that human beings do. This issue considers the inte"
+    },
+    {
+      "question": "Which publisher released the book 'Open Data Structures' by Pat Morin?",
+      "ok": false,
+      "answer": "The book *Open Data Structures* by Pat Morin was published by CRC Press in 2004 [source: 3]."
+    },
+    {
+      "question": "What is the difference between 'Machine unlearning' and 'M-theory (learning framework)' as defined in the text?",
+      "ok": false,
+      "answer": "I don't know based on the available college data."
+    },
+    {
+      "question": "What specific field is considered particularly useful for inductive logic programming?",
+      "ok": true,
+      "answer": "Inductive logic programming is particularly useful in bioinformatics and natural language processing. [source: [1]]"
+    },
+    {
+      "question": "Who are the authors listed in the references section of the provided text?",
+      "ok": false,
+      "answer": "Based on the provided context, the following authors are listed in the references section:\n\n*   **Robert Bly**: Author of *Iron John: A Book About Men*. [source: 4]\n*   **William G. Ouchi**: Author of"
+    },
+    {
+      "question": "What does the text say about infinite stacks?",
+      "ok": true,
+      "answer": "Based on the provided context, the text states that while axioms do not exclude infinite stacks or circular stacks, they also do not exclude specific problematic states like those where `pop(s) = s` o"
+    },
+    {
+      "question": "Which hardware replaced central processing units (CPUs) for large-scale machine learning training in the late 2010s?",
+      "ok": true,
+      "answer": "Graphics processing units (GPUs), often with AI-specific enhancements, displaced CPUs as the dominant method of training large-scale commercial cloud AI. [source: [1]]"
+    },
+    {
+      "question": "What happens when a push operation is performed on an abstract stack?",
+      "ok": false,
+      "answer": "When a push operation is performed on an abstract stack, it inserts a data item onto the stack [source: [2]]. If the stack pointer points to the current topmost item, it will be updated before the new"
+    },
+    {
+      "question": "Does association rule learning consider the order of items within a transaction?",
+      "ok": true,
+      "answer": "No, association rule learning does not consider the order of items within a transaction.\n\nAccording to source [1], \"association rule learning typically does not consider the order of items either with"
+    },
+    {
+      "question": "What is the process of rehashing a bucket's items in accordance with a new hash function called?",
+      "ok": true,
+      "answer": "The process of rehashing a bucket's items in accordance with a new hash function is termed as **cleaning**. This is implemented through the command pattern by encapsulating operations like Add(key), G"
+    },
+    {
+      "question": "How does the GC determine which objects are reachable for marking?",
+      "ok": false,
+      "answer": "The .NET Framework's garbage collector determines which objects are reachable by recursively enumerating all objects reachable from a set of **root objects**. These root objects include pointers to st"
+    },
+    {
+      "question": "Which programming languages are most commonly used to write operating systems, and what potential vulnerability do they create?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no information regarding which programming languages are most commonly used to write operating systems or the specific vulnerabilities they create. The availabl"
+    },
+    {
+      "question": "What are the three types of machine learning methods mentioned in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, the three types of machine learning methods are:\n\n1.  **Supervised learning**: The computer is presented with example inputs and their desired outputs [source: [2]].\n2. "
+    },
+    {
+      "question": "What is the typical range for the maximum load factor (\u03b1max) required for open addressing hash tables to maintain acceptable performance?",
+      "ok": true,
+      "answer": "Based on the provided context, the typical range for the maximum load factor ($\\alpha_{max}$) required for **open addressing** hash tables is around **0.6 to 0.75**.\n\nThis information is found in [sou"
+    },
+    {
+      "question": "Which company developed the proprietary UNIX operating system macOS?",
+      "ok": true,
+      "answer": "The proprietary UNIX operating system macOS was developed by Apple Inc. [source: [1]]"
+    },
+    {
+      "question": "What is the primary purpose of a set data structure according to the text?",
+      "ok": false,
+      "answer": "Based on the provided context, there is no mention of a \"set\" data structure or its primary purpose. The text discusses arrays, linked lists, records, hash tables, and stacks, but does not define sets"
+    },
+    {
+      "question": "In what year was a report on the machine translation language by Victor Yngve published?",
+      "ok": true,
+      "answer": "The report on the machine translation language by Victor Yngve was published in **1958**.\n\nSource [2]: \"...A report on this language entitled \"A programming language for mechanical translation\" appear"
+    },
+    {
+      "question": "Which companies failed to identify a gorilla in Google Photos eight years after the initial discovery?",
+      "ok": true,
+      "answer": "Based on the provided context, the following companies failed to identify a gorilla in Google Photos eight years after the initial discovery:\n\n*   Apple\n*   Facebook\n*   Microsoft\n*   Amazon\n\n**Source"
+    },
+    {
+      "question": "What is the worst-case lookup complexity for Singling out collision resolution?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no mention of \"Singling out collision resolution\" or a specific algorithm with that exact name. The context discusses **Hopscotch hashing** and general **collis"
+    },
+    {
+      "question": "What is the relationship between KNIME and RapidMiner as described in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no information describing the relationship between KNIME and RapidMiner. The available documents discuss data structures (arrays vs linked lists), computer netw"
+    },
+    {
+      "question": "What is one of the key characteristics of Artificial Intelligence according to Kaplan & Haenlein (2019)?",
+      "ok": true,
+      "answer": "According to the provided context, one of the key characteristics of artificial intelligence defined by Kaplan & Haenlein (2019) is that it characterizes AI in terms of a system's ability to interpret"
+    },
+    {
+      "question": "Which language includes the HashSet and HashMap as generic collections?",
+      "ok": false,
+      "answer": "Based on the provided context, the following languages include `HashSet` and `HashMap` as generic collections:\n\n*   **Java**: Includes `HashSet`, `HashMap`, `LinkedHashSet`, and `LinkedHashMap`. [sour"
+    },
+    {
+      "question": "How does the height of a height-balanced Binary Search Tree compare to that of an unbalanced one?",
+      "ok": false,
+      "answer": "Based on the provided context, here is the comparison regarding tree heights:\n\n**Height-Balanced Trees:**\n*   The height of nodes on the path from the root to the modified leaf node must be observed a"
+    },
+    {
+      "question": "Can a VPN have explicit security features like authentication or content encryption?",
+      "ok": true,
+      "answer": "Based on the provided context, **yes**, a Virtual Private Network (VPN) can have explicit security features such as authentication or content encryption.\n\nAccording to [1], while a common application "
+    },
+    {
+      "question": "What is AlphaGo's significance in the context of deep neural networks and reinforcement learning mentioned in the text?",
+      "ok": true,
+      "answer": "AlphaGo became the first computer program to defeat a professional human Go player without handicaps on a full-sized board, using deep neural networks and reinforcement learning. [source: 2]"
+    },
+    {
+      "question": "How does the asymptotic relation between AVL trees and RB trees compare in terms of maximal heights?",
+      "ok": true,
+      "answer": "Based on the provided context, the asymptotic relation between AVL trees and RB trees regarding their maximal heights is approximately **0.720**.\n\n*   **AVL Tree Height Limit:** For a tree of size $n "
+    },
+    {
+      "question": "What happens if the searched key is not found after a nil subtree is reached?",
+      "ok": true,
+      "answer": "If the searched key is not found after a nil subtree is reached, then the key is not present in the tree. [1], [2], [3]"
+    },
+    {
+      "question": "What is the primary difference between a data structure and an ADT according to the text?",
+      "ok": true,
+      "answer": "According to the provided context, the primary difference lies in what each describes:\n\n*   **Data Structure**: Describes the physical implementation of a data type, including specifications of data o"
+    },
+    {
+      "question": "What are the two main types of communication protocols used in computer networks?",
+      "ok": false,
+      "answer": "Based on the provided context, there is no specific mention of \"two main types\" of communication protocols; instead, the text describes various layers and technologies within a protocol stack. However"
+    },
+    {
+      "question": "What are the key areas of study for artificial intelligence?",
+      "ok": true,
+      "answer": "Based on the provided context, the key areas of study for artificial intelligence include:\n\n*   **Learning, reasoning, knowledge representation, planning, natural language processing, and perception**"
+    },
+    {
+      "question": "What does bandwidth refer to in terms of data transfer?",
+      "ok": true,
+      "answer": "Bandwidth refers to the average rate of successful data transfer through a communication path, measured in bits per second (bit/s). It can refer to consumed bandwidth or achieved throughput [1]. This "
+    },
+    {
+      "question": "Which hobby operating systems are mentioned as examples?",
+      "ok": true,
+      "answer": "Based on the provided context, the following hobby operating systems are mentioned as examples:\n\n*   **Syllable** [source: https://en.wikipedia.org/wiki/Operating_system]\n*   **TempleOS** [source: htt"
+    },
+    {
+      "question": "What data structure does the iterative breadth-first search algorithm use instead of a stack?",
+      "ok": true,
+      "answer": "The iterative breadth-first search algorithm uses a **queue** instead of a stack.\n\n*   According to [2], \"it uses a queue (First In First Out) instead of a stack (Last In First Out)\".\n*   [3] confirms"
+    },
+    {
+      "question": "How does an unrolled linked list improve cache performance?",
+      "ok": true,
+      "answer": "An unrolled linked list improves cache performance because more list elements are contiguous in memory, and less metadata needs to be stored for each element of the list [source: 1]."
+    },
+    {
+      "question": "What specific controversy arose regarding Google Photos tagging black people as gorillas?",
+      "ok": true,
+      "answer": "The specific controversy arose when Google Photos mistakenly identified Jacky Alcine and a friend as \"gorillas\" in June 2015 because the system was trained on a dataset with very few images of black p"
+    },
+    {
+      "question": "How does a generative model produce hallucinations according to the text?",
+      "ok": true,
+      "answer": "According to the provided context, a generative model produces hallucinations when it generates an incorrect statement without having an intention, belief, or awareness of whether it is true or false."
+    },
+    {
+      "question": "What is a digital communications paradigm that protects data traveling between two parties without third-party dependency?",
+      "ok": true,
+      "answer": "Based on the provided context, the digital communications paradigm described is **End-to-end encryption**.\n\nAccording to source [1], this paradigm involves encrypting data so only the intended recipie"
+    },
+    {
+      "question": "What is the worst-case lookup complexity for Cuckoo hashing?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no specific mention of the worst-case lookup complexity for **Cuckoo hashing**. The text discusses that cuckoo hashing is a collision resolution scheme where K-"
+    },
+    {
+      "question": "What is the function of set_edge_value in the provided text?",
+      "ok": true,
+      "answer": "Based on the provided context, the function of `set_edge_value` is to **set the value associated with an edge** to a specific value [source: 1].\n\nThe source file path for this information is:\n[1] (htt"
+    },
+    {
+      "question": "What is the maximum increase in the height of an AVL subtree after a single insertion?",
+      "ok": true,
+      "answer": "Based on the provided context, the maximum increase in the height of an AVL subtree after a single insertion is **1**.\n\nThis occurs when a new node is inserted as a child of an existing node, causing "
+    },
+    {
+      "question": "Why should each node using Robin Hood hashing store an extra value?",
+      "ok": true,
+      "answer": "Each node using Robin Hood hashing should be augmented to store an extra value, specifically the **incremental PSL length** of the item [source: 3], [source: 4]. This allows the algorithm to compare a"
+    },
+    {
+      "question": "Why is a dynamic array preferred over a linked list or self-balancing binary search tree in cache-conscious variants of separate chaining?",
+      "ok": true,
+      "answer": "A dynamic array is preferred because its contiguous allocation pattern allows hardware-cache prefetchers, such as translation lookaside buffers, to exploit the data structure's layout, resulting in re"
+    },
+    {
+      "question": "What was the first real-time, remote use of a computing machine demonstrated in 1940?",
+      "ok": true,
+      "answer": "The first real-time, remote use of a computing machine was demonstrated in 1940 when George Stibitz connected a teletype at Dartmouth to a Bell Labs computer running his Complex Number Calculator [1]."
+    },
+    {
+      "question": "How much money was awarded for winning the Grand Prize in the Netflix Prize?",
+      "ok": true,
+      "answer": "The Grand Prize in the Netflix Prize was awarded $1 million [source: 2]."
+    },
+    {
+      "question": "What are some recommendations for handling robot-learning methods that reproduce harmful stereotypes?",
+      "ok": true,
+      "answer": "Based on the provided context, here are the recommendations for handling robot-learning methods that reproduce harmful stereotypes:\n\n*   **Pause or rework:** The authors recommend that such methods be"
+    },
+    {
+      "question": "What data structure allows a circularly linked list to traverse the full list beginning at any given node?",
+      "ok": true,
+      "answer": "Based on the provided context, a **circularly linked list** allows traversal of the full list beginning at any given node because all nodes are linked in a continuous circle without using null. This s"
+    },
+    {
+      "question": "Which operating systems are listed as derivatives of macOS?",
+      "ok": false,
+      "answer": "Based on the provided context, the following operating systems are listed as derivatives of macOS:\n\n*   **iOS**\n*   **iPadOS**\n*   **watchOS**\n*   **tvOS**\n*   **audioOS**\n*   **visionOS**\n\nThese are "
+    },
+    {
+      "question": "How does a supervised learning algorithm represent training examples?",
+      "ok": true,
+      "answer": "Supervised learning algorithms build a mathematical model of a set of data that contains both the inputs and the desired outputs, where each training example is represented by an array or vector, some"
+    },
+    {
+      "question": "What feature introduced by the .NET Framework allows data types and programming constructs to interact conforming to CLI specifications?",
+      "ok": true,
+      "answer": "The feature is the **Common Type System (CTS)**. According to [source:1], CTS defines all possible data types and programming constructs supported by CLR and how they may or may not interact conformin"
+    },
+    {
+      "question": "In what scenario is the approach of using a minimal shared structure with separate handling routines commonly applied?",
+      "ok": true,
+      "answer": "The approach of using a minimal shared structure with separate handling routines is commonly applied in **message parsing routines** where several types of messages are received but all start with the"
+    },
+    {
+      "question": "How many parts does a search algorithm consisting of hashing consist of according to the text?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no mention of how many parts a search algorithm consisting of hashing consists of. The available information discusses hash tables, their performance, collision"
+    },
+    {
+      "question": "How many multiplications and additions are required by the given formula for any array that fits in memory?",
+      "ok": true,
+      "answer": "Based on the provided context, the formula for a multidimensional array requires **k multiplications** and **k additions**, where k is the number of dimensions.\n\n*   This is explicitly stated in sourc"
+    },
+    {
+      "question": "What are the two primary operations performed on a stack?",
+      "ok": true,
+      "answer": "The two primary operations performed on a stack are **push** and **pop**.\n\n*   **Push**: Adds an element to the top of the stack [5].\n*   **Pop**: Removes the most recently added element from the stac"
+    },
+    {
+      "question": "What happens to a hash table if it becomes 'too empty' after deleting some elements?",
+      "ok": true,
+      "answer": "Based on the provided context, when a hash table becomes \"too empty\" after deleting some elements, **resizing may be performed** to avoid excessive memory usage. This process involves allocating a new"
+    },
+    {
+      "question": "In which specific type of collision resolution is a dynamic array used instead of a linked list?",
+      "ok": true,
+      "answer": "A dynamic array is used in open addressing collision resolution instead of a linked list because it is more cache-friendly due to its contiguous allocation pattern, which allows hardware-cache prefetc"
+    },
+    {
+      "question": "What is the primary purpose of balanced binary search trees?",
+      "ok": true,
+      "answer": "Based on the provided context, the primary purpose of balanced binary search trees is to **confine the tree height** [source: 3].\n\nWhile standard binary search trees can degenerate into singly linked "
+    },
+    {
+      "question": "What is the title of the article discussing hashing algorithms mentioned in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no specific article titled \"Selecting a hashing algorithm\" that discusses hashing algorithms in detail. The context mentions an external link to this topic [sou"
+    },
+    {
+      "question": "Which author wrote a book titled 'Data Structures and Algorithm Analysis'?",
+      "ok": true,
+      "answer": "The author who wrote a book titled \"Data Structures and Algorithm Analysis\" is C. Schaffer.\n\nSource: [1] (https://en.wikipedia.org/wiki/Data_structure) - \"Schaffer, C. Data Structures and Algorithm An"
+    },
+    {
+      "question": "How does the search complexity of a Binary Search Tree depend on its structure?",
+      "ok": true,
+      "answer": "The search complexity of a Binary Search Tree depends on its structure, specifically whether it remains balanced or degenerates into an unbalanced tree resembling a singly linked list.\n\n*   **Dependen"
+    },
+    {
+      "question": "What are the benefits of using tensor representations for multidimensional data in machine learning?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no information regarding the specific **benefits** of using tensor representations for multidimensional data in machine learning. The available text mentions th"
+    },
+    {
+      "question": "What is the most common form of regression analysis mentioned in the text?",
+      "ok": true,
+      "answer": "The most common form of regression analysis mentioned in the text is linear regression, which draws a single line to best fit data according to a mathematical criterion such as ordinary least squares."
+    },
+    {
+      "question": "How do you find the first useful data in a circularly linked list?",
+      "ok": true,
+      "answer": "In a circularly linked list, the first useful data is found at `list.firstNode.next` [1]."
+    },
+    {
+      "question": "What do the connections between artificial neurons represent?",
+      "ok": true,
+      "answer": "Based on the provided context, the connections between artificial neurons are called \"edges\". These edges transmit information, a \"signal\", from one artificial neuron to another [source: 1]. Additiona"
+    },
+    {
+      "question": "What is the primary purpose of the second part of the hash table algorithm described in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no mention of a \"second part\" of a hash table algorithm or its specific purpose. The available information describes the general definition and properties of ha"
+    },
+    {
+      "question": "What is one of the significant negative impacts of AI on land, water, and climate?",
+      "ok": true,
+      "answer": "One significant negative impact of AI on land, water, and climate is that it uses large amounts of electricity, requires mining of minerals, and generates large amounts of electronic waste [1]. Additi"
+    },
+    {
+      "question": "What is the term used for an operation that triggers an interrupt and causes the CPU to re-enter supervisor mode?",
+      "ok": false,
+      "answer": "Based on the provided context, there is no specific term defined for an operation that triggers an interrupt and causes the CPU to re-enter **supervisor mode**. The text mentions that interrupts cause"
+    },
+    {
+      "question": "How does the device communicate its completion of writing data to the processor?",
+      "ok": true,
+      "answer": "The device communicates its completion of writing data to the processor by asserting an interrupt request.\n\nSource [2]: \"When the device finishes writing, the device will interrupt the currently runni"
+    },
+    {
+      "question": "How does inserting a node at the beginning affect the firstNode variable?",
+      "ok": true,
+      "answer": "Inserting a node at the beginning of a singly linked list requires a separate function that updates the `firstNode` variable to point to the new node [source: 1], [source: 2], [source: 3], [source: 5]"
+    },
+    {
+      "question": "Why do open source developers prefer releasing source code over relying on security by obscurity?",
+      "ok": false,
+      "answer": "Open source developers prefer releasing source code because it prevents developers from placing trust in secrecy and thus relies on the unreliable practice of security by obscurity [source: 2]. This a"
+    },
+    {
+      "question": "Why did printers include catchwords at the end of printed pages?",
+      "ok": true,
+      "answer": "Printers included catchwords at the end of printed pages to verify that they were printing each verso page on the back of the properly preceding recto page and to ensure that during collation and bind"
+    },
+    {
+      "question": "How does a router determine where to forward packets?",
+      "ok": true,
+      "answer": "A router determines where to forward packets by processing the routing information included in the packet, which is often processed in conjunction with its routing table [source: [1]]. The router uses"
+    },
+    {
+      "question": "How does a higher AUC relate to the performance of a machine learning model?",
+      "ok": true,
+      "answer": "A higher Area Under the ROC Curve (AUC) is associated with a better performing machine learning model [source: 1]."
+    },
+    {
+      "question": "In which year was BFS invented for the first time according to the text?",
+      "ok": true,
+      "answer": "Breadth-first search (BFS) was invented for the first time in **1945** by Konrad Zuse, who reinvented it in 1959.\n\n*   Source [1]: \"...BFS and its application in finding connected components of graphs"
+    },
+    {
+      "question": "Which specific types of storage are mentioned as being used by data structures?",
+      "ok": true,
+      "answer": "Based on the provided context, the following specific types of storage are mentioned as being used by data structures:\n\n*   **Primary memory (RAM)**\n*   **Secondary storage (such as disks)**\n*   **Con"
+    },
+    {
+      "question": "What is the purpose of the 'Next' field in an array-based linked list structure?",
+      "ok": true,
+      "answer": "The 'Next' field in an array-based linked list structure stores the index of the next entry in the array [source: 2]. This allows elements to be linked without pointers, using indices instead."
+    },
+    {
+      "question": "How are elements in an array typically accessed?",
+      "ok": true,
+      "answer": "Elements in an array are typically accessed using an integer index, which is also called a subscript [source:5]. This index maps the array value to a stored object by computing its address through a m"
+    },
+    {
+      "question": "How does the recursive search procedure continue until it stops?",
+      "ok": true,
+      "answer": "The recursive search procedure continues until it stops when it encounters a **nil subtree** or the **key being searched for**. At this point, the recursion terminates because the base case condition "
+    },
+    {
+      "question": "How do calling conventions typically use a special stack?",
+      "ok": true,
+      "answer": "Calling conventions typically use a special stack, known as the \"call stack,\" to hold information about procedure/function calling and nesting [source: 1]. This stack is used implicitly by compilers t"
+    },
+    {
+      "question": "What is the difference between a field and a record variable according to the text?",
+      "ok": true,
+      "answer": "According to the provided context, a **field** is an element of a record that is usually called by name, whereas a **record variable** is an aggregate data structure containing other values indexed by"
+    },
+    {
+      "question": "What are the three types of learning mentioned in the context of classifier systems?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no mention of \"classifier systems\" or their specific types of learning. The context discusses machine learning approaches generally as Supervised learning, Unsu"
+    },
+    {
+      "question": "What is the primary function of the category system mentioned in the text?",
+      "ok": true,
+      "answer": "The primary function of the category system mentioned in the text is for Wikipedia editors to categorize redirects, not readers. This categorization is intended for Wikipedia editors and helps users b"
+    },
+    {
+      "question": "How does the performance of a hash table change as the load factor increases?",
+      "ok": true,
+      "answer": "Based on the provided context, the performance of a hash table deteriorates as the load factor increases [source: [1], [2], [3], [4]].\n\nSpecifically:\n*   The efficiency depends on the load factor ($\\a"
+    },
+    {
+      "question": "What happens to a message that needs to traverse a network route that is not immediately available?",
+      "ok": true,
+      "answer": "When a packet needs to traverse a network route that is not immediately available, it is queued and waits until a link becomes free [source: 1]."
+    },
+    {
+      "question": "What is the primary method used to determine if a rotation will occur in a balanced binary tree?",
+      "ok": true,
+      "answer": "The primary method used to determine if a rotation will occur in a balanced binary tree is checking the **balance factor** of each node after an insertion. If the temporary balance factor remains with"
+    },
+    {
+      "question": "How many millennia does the history of linked listing precede the digital era?",
+      "ok": true,
+      "answer": "The history of linked listing precedes the digital era by over two millennia [source: 7]."
+    },
+    {
+      "question": "Which company uses federated machine learning to train search query prediction models on mobile phones?",
+      "ok": true,
+      "answer": "Based on the provided context, **Google** (specifically through its Gboard application) uses federated machine learning to train search query prediction models on users' mobile phones without sending "
+    },
+    {
+      "question": "What is the publication year of the article titled 'Programming the Logic Theory Machine'?",
+      "ok": true,
+      "answer": "The publication year of the article titled \"Programming the Logic Theory Machine\" is 1957. This information is found in [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\training\\"
+    },
+    {
+      "question": "What happens in CLR when a method call requires specific permissions that are not granted?",
+      "ok": true,
+      "answer": "When calling code in the CLR that demands specific permissions, it performs a call stack walk to check every assembly in the call stack for the required permission. If any assembly is not granted the "
+    },
+    {
+      "question": "Can a COMPAS algorithm accommodate all possible measures of fairness when the base rates of re-offence differ between groups?",
+      "ok": true,
+      "answer": "No, according to the provided context, it is mathematically impossible for a program like COMPAS to accommodate all possible measures of fairness when the base rates of re-offence are different for wh"
+    },
+    {
+      "question": "What does the text describe as the representation of training data?",
+      "ok": true,
+      "answer": "The text describes training data as a set of training examples, where each example has one or more inputs and a desired output known as a supervisory signal [source: 1]. In the mathematical model, eac"
+    },
+    {
+      "question": "What is the worst-case running time for traversing a list to find a specific node?",
+      "ok": true,
+      "answer": "The worst-case running time for traversing a list to find a specific node is **O(n)** (linear search).\n\nThis occurs when the linked list is unsorted, as finding an element requires checking every node"
+    },
+    {
+      "question": "What are the categories of signals mentioned in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no mention of specific categories of signals other than those listed in the general description of Unix-like operating systems. The text states that \"Signals ma"
+    },
+    {
+      "question": "How can hash collisions be handled when implementing caches using hash tables?",
+      "ok": true,
+      "answer": "Hash collisions can be handled by discarding one of the colliding entries\u2014usually erasing the old item that is currently stored in the table and overwriting it with the new item, so every item in the "
+    },
+    {
+      "question": "What programming languages originally supported multi-dimensional arrays?",
+      "ok": true,
+      "answer": "The earliest high-level programming languages, including FORTRAN (1957), Lisp (1958), COBOL (1960), and ALGOL 60 (1960), supported multi-dimensional arrays. [source: https://en.wikipedia.org/wiki/Arra"
+    },
+    {
+      "question": "What distinguishes classification algorithms from regression algorithms?",
+      "ok": true,
+      "answer": "Classification algorithms are used when the outputs are restricted to a limited set of values, while regression algorithms are used when the outputs can take any numerical value within a range [1], [2"
+    },
+    {
+      "question": "What are the three main types of machine learning methods mentioned in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, the three main types of machine learning methods are **Supervised learning**, **Unsupervised learning**, and **Reinforcement learning** [source: 1].\n\n*   **Supervised le"
+    },
+    {
+      "question": "What is the main difference between linear singly linked lists and other variants regarding tail-sharing?",
+      "ok": true,
+      "answer": "Based on the provided context, the main difference regarding tail-sharing is as follows:\n\n*   **Linear singly linked lists** allow tail-sharing. This means that if a new node is added at the beginning"
+    },
+    {
+      "question": "What year did a machine learning algorithm get applied to study fine art paintings?",
+      "ok": true,
+      "answer": "The machine learning algorithm was applied in the field of art history to study fine art paintings in 2014 [source: 1]."
+    },
+    {
+      "question": "Why might a linked list be preferred over a dynamic array in some cases?",
+      "ok": true,
+      "answer": "A linked list may be preferred over a dynamic array in the following cases based on the provided context:\n\n*   **Insertion or deletion at specific points:** Inserting or deleting an element at a speci"
+    },
+    {
+      "question": "What is the maximum RAM requirement for a flexible Linux system as mentioned in the text?",
+      "ok": true,
+      "answer": "The maximum RAM requirement for a flexible Linux system, as mentioned in the text, is under 16 MB [source: 1]."
+    },
+    {
+      "question": "In which decade did machine learning start to flourish as a field distinct from artificial intelligence?",
+      "ok": true,
+      "answer": "Machine learning started to flourish as a field distinct from artificial intelligence in the **1990s**.\n\n*   [source: https://en.wikipedia.org/wiki/Machine_learning]"
+    },
+    {
+      "question": "In which year did an article in The Wall Street Journal note the use of machine learning by Rebellion Research to predict the 2008 financial crisis?",
+      "ok": true,
+      "answer": "In 2010, an article in The Wall Street Journal noted the use of machine learning by Rebellion Research to predict the 2008 financial crisis. [source: [1]]"
+    },
+    {
+      "question": "What is the definition of a balanced tree provided in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, a **balanced tree** is defined as a tree where \"the number of leaves of the subtrees\" differ by at most 1 [source: [2]]. Additionally, it is noted that while this condit"
+    },
+    {
+      "question": "Can a single end-sentinel node be shared among multiple singly linked non-circular lists?",
+      "ok": true,
+      "answer": "Yes, a single end-sentinel node can be shared among multiple singly linked non-circular lists. This is possible because the same end-sentinel node may be used for every such list [source: 1].\n\nAdditio"
+    },
+    {
+      "question": "How does parallelism with multiple threads running on different CPUs benefit a program?",
+      "ok": true,
+      "answer": "Based on the provided context, here is the answer regarding the benefits of parallelism with multiple threads running on different CPUs:\n\n**Benefit:** Parallelism with multiple threads running on diff"
+    },
+    {
+      "question": "What happens if a hypothesis is less complex than the function underlying the data?",
+      "ok": true,
+      "answer": "If the hypothesis is less complex than the function, then the model has underfitted the data [1]."
+    },
+    {
+      "question": "Which mathematical models are included in the tools developed for decision theory and information value theory?",
+      "ok": true,
+      "answer": "The mathematical models included in the tools developed for decision theory and information value theory are Markov decision processes, dynamic decision networks, game theory, and mechanism design. [s"
+    },
+    {
+      "question": "What is the DOI for the article 'Selecting a hashing algorithm'?",
+      "ok": true,
+      "answer": "The DOI for the article \"Selecting a hashing algorithm\" is 10.1002/spe.4380200207 [source: [1], [2]]."
+    },
+    {
+      "question": "What is required to insert a node directly into an existing linked list?",
+      "ok": true,
+      "answer": "Based on the provided context, inserting a node directly into an existing singly linked list **cannot be done**. The text explicitly states that \"Inserting a node before an existing one cannot be done"
+    },
+    {
+      "question": "What is the mnemonic format used for signal numbers in Unix-like operating systems?",
+      "ok": true,
+      "answer": "The mnemonic format used for signal numbers in Unix-like operating systems is **mnemonic format** [1]."
+    },
+    {
+      "question": "What are the main caveats associated with belief function approaches in machine learning compared to Bayesian approaches?",
+      "ok": true,
+      "answer": "Based on the provided context, here are the main caveats associated with belief function approaches in machine learning compared to Bayesian approaches:\n\n*   **Caveats regarding uncertainty quantifica"
+    },
+    {
+      "question": "Which unit covers trees and binary search trees?",
+      "ok": true,
+      "answer": "Based on the provided context, the **Data Structures** unit covers trees and binary search trees.\n\n*   The Data Structures Handout explicitly lists \"Trees\" as a category of data structures [source: C:"
+    },
+    {
+      "question": "Why do devices like hard disk drives and solid-state drives require direct memory access instead of interrupting the CPU for every byte transferred?",
+      "ok": true,
+      "answer": "Devices like hard disk drives and solid-state drives require Direct Memory Access (DMA) because interrupting the CPU for every byte or word transferred would require too much CPU time. Data is transfe"
+    },
+    {
+      "question": "What types of media are commonly used to link devices in a computer network according to the text?",
+      "ok": true,
+      "answer": "Based on the provided context, the following types of media are commonly used to link devices in a computer network:\n\n*   **Electrical cable** [1]\n*   **Optical fiber** [1]\n*   **Free space** [1]\n*   "
+    },
+    {
+      "question": "Why might a computer representation of an integer be insufficient for certain calculations?",
+      "ok": false,
+      "answer": "A computer representation of an integer may be insufficient for certain calculations due to issues such as arithmetic overflow, where the abstract data type specifies a valid result but the fixed-widt"
+    },
+    {
+      "question": "How does a ChatGPT search compare in terms of electrical energy usage to a Google search?",
+      "ok": true,
+      "answer": "A ChatGPT search involves 10 times as much electrical energy as a Google search [source: 1]."
+    },
+    {
+      "question": "What is the primary advantage of using an adjacency list for graph representation?",
+      "ok": true,
+      "answer": "Based on the provided context, the primary advantages of using an **adjacency list** for graph representation include:\n\n*   **Efficiency in sparse graphs:** Adjacency lists are generally preferred whe"
+    },
+    {
+      "question": "Which two main forms of formal logic are mentioned in the text?",
+      "ok": true,
+      "answer": "The two main forms of formal logic mentioned in the text are propositional logic and predicate logic.\n\n*   **Propositional logic**: Operates on statements that are true or false and uses logical conne"
+    },
+    {
+      "question": "Which operating system is listed as free software distributed under the GNU General Public License (GPL)?",
+      "ok": true,
+      "answer": "Based on the provided context, **Linux** is listed as the free software distributed under the GNU General Public License (GPL). This information is found in [source: 1] and [source: 2]."
+    },
+    {
+      "question": "What is the time complexity of a binary search tree when nodes are inserted in an arbitrary order?",
+      "ok": false,
+      "answer": "Based on the provided context, the time complexity of a binary search tree (BST) when nodes are inserted in an arbitrary order is **O(n)** in the worst case.\n\nThis occurs because arbitrary insertions "
+    },
+    {
+      "question": "What is the typical size chosen for rehashing to avoid storage blip?",
+      "ok": true,
+      "answer": "The typical size chosen for rehashing to avoid a storage blip is **50%** of the new table's size [1]."
+    },
+    {
+      "question": "In what year was a report given about using teaching strategies for artificial neural networks to recognize characters?",
+      "ok": true,
+      "answer": "The report was given in 1981. [source: https://en.wikipedia.org/wiki/Machine_learning]"
+    },
+    {
+      "question": "What are the two main operations supported by a queue?",
+      "ok": true,
+      "answer": "The two main operations supported by a queue are enqueue and dequeue [1], [2].\n\n*   **Enqueue**: Adds one element to the rear of the queue [1].\n*   **Dequeue**: Removes one element from the front of t"
+    },
+    {
+      "question": "How many keys can be inserted to or deleted from an AVL tree during a split operation?",
+      "ok": true,
+      "answer": "Based on the provided context, **one key** can be inserted to or deleted from an AVL tree during a split operation.\n\n*   Source [1]: \"For union, intersection or difference, either one key or multiple "
+    },
+    {
+      "question": "Which field in a singly linked list points to the next node in the line of nodes?",
+      "ok": true,
+      "answer": "The field that points to the next node in a singly linked list is called **next**.\n\n*   According to [source: C:/Users/Lenovo/OneDrive/Desktop/undertand ai/college-ai/data\\training\\cleaned\\corpus.txt]"
+    },
+    {
+      "question": "What are some examples of data structures that use arrays to implement?",
+      "ok": true,
+      "answer": "Based on the provided context, here are examples of data structures that use arrays to implement:\n\n*   **Arrays**: The text explicitly states that \"An array is structure containing elements in a speci"
+    },
+    {
+      "question": "What hypothesis did Newell and Simon propose in 1976 to explain intelligent action?",
+      "ok": true,
+      "answer": "Newell and Simon proposed the physical symbol systems hypothesis in 1976 to explain intelligent action [source: 1]. This hypothesis stated that \"A physical symbol system has the necessary and sufficie"
+    },
+    {
+      "question": "What is an advantage of using breadth-first search over depth-first search when measuring path length?",
+      "ok": true,
+      "answer": "Based on the provided context, there is no explicit statement comparing the **path length** measured by Breadth-First Search (BFS) versus Depth-First Search (DFS). The available information highlights"
+    },
+    {
+      "question": "What is the purpose of the add_edge function in a graph data structure?",
+      "ok": true,
+      "answer": "The `add_edge` function adds an edge from vertex x to vertex y, provided that the edge does not already exist [2].\n\n**Source:** [2] (https://en.wikipedia.org/wiki/Graph_%28abstract_data_type%29)"
+    },
+    {
+      "question": "Why are linked lists unsuitable for applications that require quick lookup by index?",
+      "ok": true,
+      "answer": "Linked lists are unsuitable for applications requiring quick lookup by index because they allow only sequential access to elements, whereas arrays and dynamic arrays allow constant-time random access "
+    },
+    {
+      "question": "What are some common tradeoffs involving linked list structures?",
+      "ok": false,
+      "answer": "Based on the provided context, here are the common tradeoffs involving linked list structures:\n\n*   **Data Access Time:** Data access time is linear with respect to the number of nodes in the list [1]"
+    },
+    {
+      "question": "What is the performance impact of marking a slot as 'vacant' in a linked list?",
+      "ok": true,
+      "answer": "Based on the provided context, marking a slot as \"vacant\" in an array causes fragmentation that impedes the performance of iteration [1], [6]. Additionally, while this operation can be done in constan"
+    },
+    {
+      "question": "What specific methods are used by AI researchers to solve problems with incomplete or uncertain information?",
+      "ok": true,
+      "answer": "AI researchers use several tools and concepts to solve problems with incomplete or uncertain information, as described in the provided context [1], [2], and [3]:\n\n*   **Probabilistic methods:** These "
+    },
+    {
+      "question": "What is a transparent data type?",
+      "ok": true,
+      "answer": "A transparent data type is a form of abstract data type where the implementation details are hidden from clients, allowing them to use the interface without knowing how the underlying operations are i"
+    },
+    {
+      "question": "What is the main advantage of using a multiply linked list over a doubly linked list?",
+      "ok": false,
+      "answer": "Based on the provided context, there is no mention of a \"multiply linked list\" or its advantages over a doubly linked list. The available information discusses singly linked lists, circularly linked l"
+    },
+    {
+      "question": "What type of software is CrossNet?",
+      "ok": true,
+      "answer": "CrossNet is a free software implementation of CLI and parts of FCL, licensed under the MIT License. It includes support for ASP.NET, ADO.NET, and Windows Forms libraries, as well as C# and VB.NET comp"
+    },
+    {
+      "question": "How do manifold learning algorithms differ from sparse coding algorithms in terms of their constraints?",
+      "ok": true,
+      "answer": "Manifold learning algorithms attempt to learn low-dimensional representations under the constraint that the learned representation is low-dimensional [source: 1]. Sparse coding algorithms attempt to l"
+    },
+    {
+      "question": "What is the formula for the hash value h(x) in the hashing by division scheme?",
+      "ok": true,
+      "answer": "The formula for the hash value $h(x)$ in the hashing by division scheme is $h(x) = x \\mod m$, where $m$ is the size of the table [1], [2]."
+    },
+    {
+      "question": "What happens if you include a dummy element at the front of a linked list?",
+      "ok": true,
+      "answer": "Including a dummy element at the front of a linked list eliminates special cases for the beginning of the list, rendering operations like `insertBeginning()` and `removeBeginning()` unnecessary. In th"
+    },
+    {
+      "question": "What are the two main categories of reinforcement learning algorithms mentioned in the text?",
+      "ok": true,
+      "answer": "Based on the provided context, there are no specific \"two main categories\" explicitly named for reinforcement learning algorithms. The text describes them as a field concerned with how software agents"
+    },
+    {
+      "question": "How does the cache locality of arrays compare to that of linked lists?",
+      "ok": true,
+      "answer": "Arrays have better cache locality compared to linked lists [1], [2]. This is because arrays store data contiguously in memory, allowing for optimal locality of reference and efficient use of data cach"
+    },
+    {
+      "question": "What are the two closely related approaches mentioned for exploring all nodes in a connected component?",
+      "ok": true,
+      "answer": "Based on the provided context, the two closely related approaches mentioned for exploring all nodes in a connected component are **Breadth-first search (BFS)** and **depth-first search (DFS)**.\n\n*   *"
+    },
+    {
+      "question": "Who is credited with inventing the idea of using remainder modulo a prime as a hash function?",
+      "ok": true,
+      "answer": "The idea of using remainder modulo a prime as a hash function is credited to **Arnold Dumey**.\n\nSource [1]: \"The first published work on hashing with chaining is credited to Arnold Dumey, who discusse"
+    },
+    {
+      "question": "Who created ARCNET in 1976?",
+      "ok": true,
+      "answer": "John Murphy of Datapoint Corporation created ARCNET in 1976. [source: https://en.wikipedia.org/wiki/Computer_network]"
+    },
+    {
+      "question": "Why is feature learning motivated in machine learning tasks like classification?",
+      "ok": true,
+      "answer": "Feature learning is motivated by the fact that machine learning tasks such as classification often require input that is mathematically and computationally convenient to process [source: 1]."
+    },
+    {
+      "question": "What is the primary purpose of the TSS/360 operating system mentioned in the text?",
+      "ok": true,
+      "answer": "The primary purpose of the TSS/360 operating system was to use a double linked list for their file system catalog [source: 5]."
+    },
+    {
+      "question": "How are singly linked lists typically constructed in many functional languages like Lisp and Scheme?",
+      "ok": true,
+      "answer": "In many functional languages, such as Lisp and Scheme, singly linked lists are constructed from nodes, each called a **cons** or **cons cell**. Each cons cell has two fields: the **car**, which is a r"
+    },
+    {
+      "question": "What are the two main techniques discussed for resolving collisions in hash tables?",
+      "ok": false,
+      "answer": "The two main techniques discussed for resolving collisions in hash tables are separate chaining and open addressing [source: [3]].\n\nSeparate chaining involves building a linked list of key-value pairs"
+    }
+  ]
+}
