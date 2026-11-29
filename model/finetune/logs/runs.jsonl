@@ -1,0 +1,1 @@
+{"base": "Qwen/Qwen2.5-0.5B-Instruct", "epochs": 3, "lr": 0.0002, "samples": 20, "out_dir": "C:\\Users\\Lenovo\\OneDrive\\Desktop\\undertand ai\\college-ai\\model\\finetune\\adapters\\run_1795930768"}
