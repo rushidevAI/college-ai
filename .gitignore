@@ -21,3 +21,7 @@ Thumbs.db
 drive/
 # Crawler state
 rag/crawler/state/*/state.json
+
+# Trained adapters (too large)
+model/finetune/adapters/*
+!model/finetune/adapters/.gitkeep
