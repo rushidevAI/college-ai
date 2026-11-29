@@ -7,11 +7,13 @@ from .pptx_extractor import PptxExtractor
 from .text_extractor import TextExtractor
 from .ocr_extractor import OcrExtractor
 from .audio_extractor import AudioExtractor
+from .xlsx_extractor import XlsxExtractor
 
 _EXT_MAP = {
     ".pdf": PdfExtractor,
     ".docx": DocxExtractor,
     ".pptx": PptxExtractor,
+    ".xlsx": XlsxExtractor,
     ".txt": TextExtractor,
     ".md": TextExtractor,
     ".png": OcrExtractor,

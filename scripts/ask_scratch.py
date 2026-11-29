@@ -17,7 +17,7 @@ def main():
         print("No trained model found. Run: python scripts/train.py --max-steps 2000")
         return
 
-    ckpt = torch.load(ckpt_path, map_location="cpu")
+    ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=True)
     model = MiniGPT(vocab_size=tok.get_vocab_size(), n_embd=256, n_head=4, n_layer=4, block_size=128)
     model.load_state_dict(ckpt["model"])
     model.eval()

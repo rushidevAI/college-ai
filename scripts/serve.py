@@ -32,6 +32,13 @@ def home():
 
 @app.post("/ask")
 def ask(req: AskRequest):
+    # Input validation
+    if not req.question or not req.question.strip():
+        return {"answer": "Please provide a question.", "sources": []}
+    if len(req.question) > 1000:
+        return {"answer": "Question too long (max 1000 characters).", "sources": []}
+    if req.role not in ("student", "faculty", "admin", "public"):
+        req.role = "student"
     hits = search(store, req.question, user_role=req.role, user_id=req.user_id)
     result = generate(req.question, hits, role=req.role)
     return {"answer": result["answer"], "sources": result["sources"]}

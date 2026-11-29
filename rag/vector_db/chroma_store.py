@@ -61,9 +61,9 @@ class ChromaStore:
         try:
             res = col.query(**kwargs)
         except Exception:
-            # Retry without where if filter invalid
-            kwargs.pop("where", None)
-            res = col.query(**kwargs)
+            # Do NOT retry without filter - that could leak data across roles.
+            # Return empty results on error.
+            res = {"documents": [[]], "metadatas": [[]], "distances": [[]], "ids": [[]]}
         docs = res.get("documents", [[]])[0]
         metas = res.get("metadatas", [[]])[0]
         dists = res.get("distances", [[]])[0]

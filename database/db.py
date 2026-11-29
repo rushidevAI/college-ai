@@ -71,7 +71,9 @@ def get_student_ids_for_user(user_role, user_id):
     cur = conn.cursor()
     if user_role == "admin" or user_role == "faculty":
         ids = [r[0] for r in cur.execute("SELECT student_id FROM students").fetchall()]
-    else:
+    elif user_id:
         ids = [user_id]
+    else:
+        ids = []  # no identity -> no access
     conn.close()
     return ids

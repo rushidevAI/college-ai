@@ -31,7 +31,8 @@ def search(store, query, user_role="student", user_id=None, collections=None, n_
         try:
             hits = store.query(col, query, n_results=n_per, where=where)
         except Exception:
-            hits = store.query(col, query, n_results=n_per)
+            # Do not retry without filter - could leak data
+            hits = []
         for h in hits:
             h["collection"] = col
             results.append(h)

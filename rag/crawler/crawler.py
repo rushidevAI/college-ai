@@ -130,9 +130,12 @@ def crawl(resume=True):
         save_visited(visited)
         save_queue(queue)
 
-        # link expansion
+        # link expansion (only Wikipedia articles, stay on allowed domain)
         if depth < max_depth:
             for link in (page.links or [])[:5]:
+                # Only follow links that look like Wikipedia article titles
+                if not link or len(link) > 100:
+                    continue
                 if link not in visited and len(queue) < max_pages * 2:
                     queue.append({"topic": link, "depth": depth + 1})
 

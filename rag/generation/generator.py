@@ -46,7 +46,7 @@ def generate(question, hits, role="student", model=None):
             if answer:
                 break
         except Exception as e:
-            answer = f"LLM error: {e}"
+            answer = "I don't know based on the available college data."
             break
     sources = []
     seen = set()

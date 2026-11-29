@@ -30,7 +30,7 @@ def main():
     for path in list(manifest.keys()):
         if path not in current_files:
             fid = manifest[path]["file_id"]
-            for col in ["academics", "notices", "exams", "admin"]:
+            for col in ["academics", "notices", "exams", "admin", "external_wikipedia"]:
                 try:
                     store.collection(col).delete(where={"file_id": fid})
                 except Exception:
@@ -46,7 +46,7 @@ def main():
         # remove old chunks if changed
         if path in manifest:
             old_fid = manifest[path]["file_id"]
-            for col in ["academics", "notices", "exams", "admin"]:
+            for col in ["academics", "notices", "exams", "admin", "external_wikipedia"]:
                 try:
                     store.collection(col).delete(where={"file_id": old_fid})
                 except Exception:
