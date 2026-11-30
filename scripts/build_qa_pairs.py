@@ -9,7 +9,7 @@ def main():
     import ollama
     p, env = paths()
     cfg = settings()
-    model = cfg["llm"]["model"]
+    model = os.environ.get("COLLEGE_LLM_MODEL", cfg["llm"]["model"])
     client = ollama.Client(host=p["ollama_host"])
 
     store = ChromaStore()

@@ -20,7 +20,7 @@ def format_context(hits):
 def generate(question, hits, role="student", model=None):
     cfg = settings()
     p, env = paths()
-    model = model or cfg["llm"]["model"]
+    model = model or os.environ.get("COLLEGE_LLM_MODEL", cfg["llm"]["model"])
     prompt_tmpl = load_prompt()
     context = format_context(hits) if hits else "No relevant context found."
     prompt = prompt_tmpl.format(role=role, context=context, question=question)
