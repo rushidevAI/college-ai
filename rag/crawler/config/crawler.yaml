@@ -2,6 +2,7 @@
 sources:
   - wikipedia
 seed_topics:
+  # Computer Science Fundamentals
   - Data structure
   - Array (data structure)
   - Linked list
@@ -15,17 +16,40 @@ seed_topics:
   - Big O notation
   - Recursion (computer science)
   - Object-oriented programming
+  # Systems
   - Database
   - Operating system
   - Computer network
+  - Process (computing)
+  - Thread (computing)
+  - Memory management
+  - File system
+  # AI & ML
   - Machine learning
   - Neural network
   - Artificial intelligence
-  - Process (computing)
+  - Deep learning
+  - Supervised learning
+  # Algorithms
+  - Breadth-first search
+  - Depth-first search
+  - Dynamic programming
+  - Greedy algorithm
+  # Web & Software
+  - HTTP
+  - REST
+  - API
+  - Git
+  - Linux
+  # Math
+  - Algorithm
+  - Complexity class
+  - Boolean algebra
+  - Linear algebra
 limits:
-  max_pages: 20
+  max_pages: 50
   max_depth: 1
-  delay_seconds: 1.0
+  delay_seconds: 1.5
   batch_size: 5
   ram_batch_mb: 100
 allowed_domains:

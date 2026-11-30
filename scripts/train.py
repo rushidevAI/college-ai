@@ -47,6 +47,10 @@ def main():
     ap.add_argument("--max-steps", type=int, default=2000)
     ap.add_argument("--batch-size", type=int, default=4)
     ap.add_argument("--lr", type=float, default=3e-4)
+    ap.add_argument("--n-embd", type=int, default=256, help="Embedding dimension")
+    ap.add_argument("--n-head", type=int, default=4, help="Attention heads")
+    ap.add_argument("--n-layer", type=int, default=4, help="Transformer layers")
+    ap.add_argument("--block-size", type=int, default=128, help="Context length")
     args = ap.parse_args()
 
     os.makedirs(CKPT_DIR, exist_ok=True)
@@ -77,7 +81,7 @@ def main():
         if args.max_steps == 2000:
             args.max_steps = 50
 
-    block_size = 128
+    block_size = args.block_size
     train_ds = QADataset(train_path, tokenizer, block_size)
     val_ds = QADataset(val_path, tokenizer, block_size)
 
@@ -92,7 +96,8 @@ def main():
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print("Device:", device, "train examples:", len(train_ds))
 
-    model = MiniGPT(vocab_size=vocab_size, n_embd=256, n_head=4, n_layer=4, block_size=block_size).to(device)
+    model = MiniGPT(vocab_size=vocab_size, n_embd=args.n_embd, n_head=args.n_head, n_layer=args.n_layer, block_size=block_size).to(device)
+    print(f"Model: {args.n_embd}d, {args.n_head}h, {args.n_layer}L, {block_size}ctx = {sum(p.numel() for p in model.parameters()):,} params")
 
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, betas=(0.9, 0.95), weight_decay=0.1)
     scaler = torch.amp.GradScaler("cuda") if device == "cuda" else None

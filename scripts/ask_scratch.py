@@ -18,7 +18,20 @@ def main():
         return
 
     ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=True)
-    model = MiniGPT(vocab_size=tok.get_vocab_size(), n_embd=256, n_head=4, n_layer=4, block_size=128)
+    import argparse
+    # Defaults match training defaults; override via env
+    # Read from config.env if available
+    env_path = os.path.join(ROOT, "model", "scratch", "config.env")
+    if os.path.exists(env_path):
+        for line in open(env_path):
+            if "=" in line:
+                k, v = line.strip().split("=", 1)
+                os.environ[k] = v
+    n_embd = int(os.environ.get("SCRATCH_N_EMBD", "256"))
+    n_head = int(os.environ.get("SCRATCH_N_HEAD", "4"))
+    n_layer = int(os.environ.get("SCRATCH_N_LAYER", "4"))
+    block_size = int(os.environ.get("SCRATCH_BLOCK_SIZE", "128"))
+    model = MiniGPT(vocab_size=tok.get_vocab_size(), n_embd=n_embd, n_head=n_head, n_layer=n_layer, block_size=block_size)
     model.load_state_dict(ckpt["model"])
     model.eval()
 
