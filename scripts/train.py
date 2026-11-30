@@ -80,15 +80,17 @@ def main():
     block_size = 128
     train_ds = QADataset(train_path, tokenizer, block_size)
     val_ds = QADataset(val_path, tokenizer, block_size)
+
+    if len(train_ds) == 0:
+        print("ERROR: no training examples. Check data.")
+        print("Run: python scripts/build_qa_pairs.py && python scripts/split_data.py")
+        return
+
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True, drop_last=False)
     val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False, drop_last=False)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print("Device:", device, "train examples:", len(train_ds))
-
-    if len(train_ds) == 0:
-        print("ERROR: no training examples. Check data.")
-        return
 
     model = MiniGPT(vocab_size=vocab_size, n_embd=256, n_head=4, n_layer=4, block_size=block_size).to(device)
 
